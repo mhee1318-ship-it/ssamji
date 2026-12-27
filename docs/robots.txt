@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mhee1318-ship-it.github.io/ssamji/sitemap.xml

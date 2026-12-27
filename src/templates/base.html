@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+{{canonical}}
+{{alternates}}
+{{verification}}
+<meta name="theme-color" content="#16356E">
+<meta property="og:type" content="{{og_type}}">
+<meta property="og:site_name" content="{{site_name}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{og_url}}">
+<meta property="og:image" content="{{og_image}}">
+<meta property="og:locale" content="{{og_locale}}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="32x32" href="{{assets}}img/icon-32.png">
+<link rel="apple-touch-icon" href="{{assets}}img/icon-180.png">
+<link rel="stylesheet" href="{{assets}}style.css">
+{{jsonld}}</head>
+<body>
+<a class="skip" href="#main">본문으로 · Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="{{home}}"><img src="{{assets}}img/pouch-emblem.svg" alt="" width="34" height="34"><span>{{short_name}}</span></a>
+    <nav class="nav">
+      <a href="{{home}}">{{nav_home}}</a>
+      <a href="{{guides}}">{{nav_guides}}</a>
+      {{lang_switch}}
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+{{content}}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand"><img src="{{assets}}img/pouch-emblem.svg" alt="" width="28" height="28"> {{site_name}}</p>
+    <p>{{footer_note}}</p>
+    <p><a href="{{privacy_url}}" rel="noopener">{{privacy}}</a> · {{contact}}</p>
+    <p class="copy">© {{year}} Ssamji</p>
+  </div>
+</footer>
+</body>
+</html>

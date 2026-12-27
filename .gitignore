@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+# Search Console 키·토큰은 저장소에 넣지 않아요
+*service-account*.json
+client_secret*.json
+gsc_token.json
+
+# 미리보기 스크린샷과 작업용 임시 기록은 저장소에 넣지 않아요
+preview/
+.env
+.env.*
+.claude-prompt.txt
+.claude-run.log
+
+# Internal automation & rules (kept local on box only)
+CLAUDE.md
+seo-bot/

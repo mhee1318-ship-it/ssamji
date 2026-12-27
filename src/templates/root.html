@@ -1,0 +1,17 @@
+<section class="chooser">
+  <img class="chooser-icon" src="{{assets}}img/icon-256.png" alt="쌈지 아이콘 · Ssamji icon" width="128" height="128">
+  <h1><span lang="ko">쌈지 - 나만의 작은 주머니</span><span class="sub" lang="en">Ssamji - My Little Pouch</span></h1>
+  <p class="lead"><span lang="ko">소중한 사진을 이 휴대폰 안에만 담아 두는 작은 주머니</span><br><span lang="en">A small pouch for the photos you keep to yourself — on this phone only.</span></p>
+  <div class="lang-buttons" id="langs">
+    <a class="btn btn-lang" href="{{ko}}" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+    <a class="btn btn-lang" href="{{en}}" hreflang="en" lang="en" data-lang="en">English</a>
+  </div>
+  <noscript><p class="small">언어를 골라 주세요 · Please choose a language</p></noscript>
+</section>
+<script>
+(function () {
+  var l = (navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
+  var a = document.querySelector('#langs [data-lang="' + l + '"]');
+  if (a) { a.classList.add("suggested"); a.parentNode.insertBefore(a, a.parentNode.firstChild); }
+})();
+</script>
