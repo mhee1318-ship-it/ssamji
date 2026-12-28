@@ -95,6 +95,6 @@ GSC 연결은 [`seo-bot/SETUP_GSC.md`](seo-bot/SETUP_GSC.md) 를 봐 주세요.
 
 ## 쓰지 않는 것
 
-- 외부 CDN·글꼴·분석 스크립트 없음, 사이트에 이메일 주소 없음 (문의는 개인정보처리방침 링크로)
+- 외부 CDN·글꼴·분석 스크립트 없음, 바닥글에 공식 문의 메일 `mhee1318+ssamji@gmail.com` 만 표시 (다른 이메일·전화번호·주소는 넣지 않음)
 - 앱에 없는 기능(iOS, 클라우드 동기화, 지문 잠금 등)은 쓰지 않아요.
 - 금지 표현 목록은 `seo-bot/validate_site.py` 의 `FORBIDDEN_TERMS` 에 있어요.
